@@ -42,6 +42,17 @@ const features = [
 
 const menuPreview: MenuPreviewItem[] = [
   {
+    href: "/jelovnik#breakfast",
+    title: "Doručak",
+    jp: "朝",
+    desc: "Sendviči, egg rolls i japanski breakfast plate.",
+    images: [
+      "/images/menu/egg-sandwich.jpg",
+      "/images/menu/tori-katsu-sandwich.jpg",
+      "/images/menu/japanese-breakfast-plate-beef.jpg",
+    ],
+  },
+  {
     href: "/jelovnik#hosomaki",
     title: "Sushi & Maki",
     jp: "寿司",

@@ -14,6 +14,17 @@ export function CategoryIcon({ id, className = "h-12 w-12" }: CategoryIconProps)
   };
 
   switch (id) {
+    case "breakfast":
+      return (
+        <svg {...common}>
+          <ellipse cx="32" cy="44" rx="18" ry="6" stroke="currentColor" strokeWidth="2" />
+          <path d="M16 42c2-12 8-22 16-26 8 4 14 14 16 26" stroke="currentColor" strokeWidth="2" />
+          <circle cx="26" cy="30" r="5" stroke="currentColor" strokeWidth="1.6" />
+          <circle cx="26" cy="30" r="2" fill="#e10600" />
+          <path d="M34 26h10M36 30h8M35 34h9" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" opacity="0.5" />
+          <path d="M40 20l1 5" stroke="#e10600" strokeWidth="1.8" strokeLinecap="round" />
+        </svg>
+      );
     case "starters":
       return (
         <svg {...common}>
@@ -150,6 +161,7 @@ export function CategoryIcon({ id, className = "h-12 w-12" }: CategoryIconProps)
 }
 
 export const categoryIconIdForPreview: Record<string, string> = {
+  Doručak: "breakfast",
   "Sushi & Maki": "hosomaki",
   Ramen: "ramen",
   "Bao buns": "bao",

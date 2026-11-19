@@ -60,10 +60,13 @@ export const galleryCategories: GalleryCategory[] = [
 
 /** Rolling strip on Početna — prava jela iz menija */
 export const homeFoodStrip = [
+  { src: "/images/menu/egg-sandwich.jpg", alt: "Egg sandwich" },
   { src: "/images/menu/dragon-roll.jpg", alt: "Dragon roll" },
   { src: "/images/menu/chicken-teriyaki-bao.jpg", alt: "Bao bun" },
+  { src: "/images/menu/tori-katsu-sandwich.jpg", alt: "Tori katsu sandwich" },
   { src: "/images/menu/beef-ramen.jpg", alt: "Beef ramen" },
   { src: "/images/menu/beef-teriyaki.jpg", alt: "Beef teriyaki" },
+  { src: "/images/menu/japanese-breakfast-plate-beef.jpg", alt: "Japanese breakfast plate" },
   { src: "/images/menu/philadelphia-roll.jpg", alt: "Philadelphia roll" },
   { src: "/images/menu/spicy-beef-bao.jpg", alt: "Spicy beef bao" },
   { src: "/images/menu/tori-katsu.jpg", alt: "Tori katsu" },

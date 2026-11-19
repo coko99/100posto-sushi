@@ -19,6 +19,62 @@ const img = (slug: string) => `/images/menu/${slug}.jpg`;
 /** Cene u RSD — jelonvik 2.pdf (sep 2026). */
 export const menuCategories: MenuCategory[] = [
   {
+    id: "breakfast",
+    title: "Breakfast",
+    subtitle: "Doručak",
+    items: [
+      {
+        name: "Egg Sandwich",
+        description:
+          "Tostirani sendvič sa kremastim jajima, mladi luk, susam, salata i spicy majonez",
+        price: 550,
+        image: img("egg-sandwich"),
+      },
+      {
+        name: "Tuna Sandwich",
+        description:
+          "Tostirani sendvič sa tunom, sveža salata, sezam i terijaki sos",
+        price: 750,
+        image: img("tuna-sandwich"),
+      },
+      {
+        name: "Tori Katsu Sandwich",
+        description:
+          "Tostirani sendvič sa paniranom piletinom, kupus, kisela šargarepa i japanski majonez",
+        price: 650,
+        image: img("tori-katsu-sandwich"),
+      },
+      {
+        name: "Egg Rolls Beef",
+        description:
+          "Rolnice od jaja punjene govedinom, terijaki sos, mladi luk i susam",
+        price: 750,
+        image: img("egg-rolls-beef"),
+      },
+      {
+        name: "Egg Rolls Chicken",
+        description:
+          "Rolnice od jaja punjene piletinom, terijaki sos, mladi luk i susam",
+        price: 750,
+        image: img("egg-rolls-chicken"),
+      },
+      {
+        name: "Japanese Breakfast Plate Beef",
+        description:
+          "Pirinač sa govedinom, jaja na oko, pečurke, mladi luk i povrće",
+        price: 750,
+        image: img("japanese-breakfast-plate-beef"),
+      },
+      {
+        name: "Japanese Breakfast Plate",
+        description:
+          "Japanski doručak: pirinač, jaja na oko, pečurke, mladi luk i povrće",
+        price: 750,
+        image: img("japanese-breakfast-plate"),
+      },
+    ],
+  },
+  {
     id: "starters",
     title: "Starters",
     subtitle: "Predjela",
