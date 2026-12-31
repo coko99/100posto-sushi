@@ -4,9 +4,9 @@ export const siteContact = {
   phoneHref: "tel:+381655605016",
   whatsappHref: "https://wa.me/381655605016",
   whatsappMessage: "Zdravo! Interesuje me rezervacija / porudžbina.",
-  /** Swap to restaurant-specific pages when confirmed */
+  /** Swap to a restaurant-specific page when confirmed */
   woltHref: "https://wolt.com/",
-  dingDongHref: "https://dingdong.rs/",
+  dingDongHref: "https://dingdong.rs/krusevac/restoran/sushi-bar-100",
   hours: "Svaki dan: 08:00 – 00:00",
   hoursLines: ["Svaki dan: 08:00 – 00:00"] as const,
   address: "Kosančićeva 25, Kruševac",
